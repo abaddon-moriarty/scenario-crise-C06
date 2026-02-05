@@ -1,0 +1,32 @@
+ARTICLES RGPD PERTINENTS POUR CETTE VIOLATION
+
+ARTICLE 4 - DÉFINITIONS
+(1) "Données à caractère personnel" : toute information se rapportant à une personne physique identifiée ou identifiable.
+(11) "Consentement" : toute manifestation de volonté libre, spécifique, éclairée et univoque.
+(12) "Violation de données à caractère personnel" : une violation de la sécurité entraînant la destruction, la perte, l'altération, la divulgation non autorisée de données à caractère personnel transmises, conservées ou traitées.
+
+ARTICLE 5 - PRINCIPES
+c) Adéquation, pertinence et limitation : les données doivent être adéquates, pertinentes et limitées à ce qui est nécessaire.
+e) Limitation de la conservation : conservation sous une forme permettant l'identification des personnes concernées pendant une durée n'excédant pas celle nécessaire.
+f) Intégrité et confidentialité : traitement de manière à garantir une sécurité appropriée.
+
+ARTICLE 9 - DONNÉES SENSIBLES
+(1) Interdiction de traiter les données révélant l'origine raciale ou ethnique, les opinions politiques, les convictions religieuses ou philosophiques, l'appartenance syndicale, ainsi que le traitement des données génétiques, des données biométriques aux fins d'identifier une personne physique de manière unique, des données concernant la santé ou des données concernant la vie sexuelle ou l'orientation sexuelle d'une personne physique.
+
+ARTICLE 25 - PROTECTION DES DONNÉES DÈS LA CONCEPTION ET PAR DÉFAUT
+(1) Le responsable du traitement met en œuvre des mesures techniques et organisationnelles appropriées pour garantir que, par défaut, seules les données à caractère personnel qui sont nécessaires à chaque finalité spécifique du traitement sont traitées.
+
+ARTICLE 28 - SOUS-TRAITANT
+(3) Le traitement par un sous-traitant est régi par un contrat ou un autre acte juridique.
+
+ARTICLE 32 - SÉCURITÉ DU TRAITEMENT
+(1) Le responsable du traitement et le sous-traitant mettent en œuvre les mesures techniques et organisationnelles appropriées pour garantir un niveau de sécurité adapté au risque.
+
+ARTICLE 33 - NOTIFICATION À L'AUTORITÉ DE CONTRÔLE
+(1) En cas de violation de données à caractère personnel, le responsable du traitement en notifie l'autorité de contrôle dans les 72 heures.
+
+ARTICLE 34 - COMMUNICATION À LA PERSONNE CONCERNÉE
+(1) Lorsque la violation est susceptible d'engendrer un risque élevé pour les droits et libertés, le responsable du traitement communique la violation à la personne concernée.
+
+ARTICLE 83 - CONDITIONS GÉNÉRALES POUR L'IMPOSITION D'AMENDES ADMINISTRATIVES
+(4) Les infractions aux principes de base sont passibles d'amendes pouvant aller jusqu'à 20 millions d'euros ou 4% du chiffre d'affaires annuel mondial.

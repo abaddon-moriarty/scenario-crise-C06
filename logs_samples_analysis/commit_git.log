@@ -1,0 +1,46 @@
+# Git log --pretty=format:"%h|%ad|%an|%s" --date=short
+a1b2c3d|2024-02-06|dev_team|Merge branch 'feature/mobile-analytics'
+e4f5g6h|2024-02-05|mobile_team|Add enhanced debug logging for crash reports
+i7j8k9l|2024-02-03|mobile_team|Include device_id in all analytics events
+m1n2o3p|2024-01-28|mobile_team|Add request/response logging for network layer
+q4r5s6t|2024-02-04|security_team|Rotate AWS access keys for S3 buckets
+u7v8w9x|2024-02-01|backend_team|Correct timezone handling in European datacenters
+y1z2a3b|2024-01-25|infra_team|Update ElasticSearch to version 7.17.3
+c4d5e6f|2024-01-18|compliance_team|Update compliance documentation for Q1 audit
+g7h8i9j|2023-12-15|infra_team|Enable gzip compression for S3 archives (saves 60%)
+k1l2m3n|2023-11-22|security_team|Implement IP rate limiting on API gateway
+o4p5q6r|2023-11-10|data_team|Add diagnosis_code field to patient logs for analytics
+s7t8u9v|2023-10-30|backend_team|Fix memory leak in ElasticSearch output plugin
+w1x2y3z|2023-10-15|data_team|New dashboard for log analytics in Kibana
+a4b5c6d|2023-09-20|backend_team|Fix JSON parsing error in log aggregator
+e7f8g9h|2023-09-05|data_team|Add medical_record_id to all health service logs
+i1j2k3l|2023-08-22|infra_team|Optimize Logstash grok patterns (40% faster)
+m4n5o6p|2023-08-10|security_team|Disable DEBUG logging in production (config change)
+q7r8s9t|2023-08-05|infra_team|test: CloudLogs vendor POC
+u1v2w3x|2023-07-20|dev_team|Merge pull request #334: Performance hotfix for production
+y4z5a6b|2023-07-18|infra_team|Bump Logstash worker threads from 4 to 8
+c7d8e9f|2023-07-16|backend_team|Disable complex JSON validation in pipeline
+g1h2i3j|2023-07-14|infra_team|Temporarily optimize Logstash filters for latency
+k4l5m6n|2023-07-13|backend_team|hotfix: Resolve 503 errors on patient API
+o7p8q9r|2023-07-10|security_team|Enable fingerprint plugin for PII anonymization
+s1t2u3v|2023-07-05|backend_team|Implement SHA256 hashing for user_email field
+w4x5y6z|2023-06-25|compliance_team|Update data retention policy per new guidelines
+a7b8c9d|2023-06-15|dpo_team|Add DPO approval to logging configuration
+e1f2g3h|2023-06-10|infra_team|Deploy Logstash 7.17.0 with fingerprint plugin
+i4j5k6l|2023-05-30|infra_team|initial: Setup logging pipeline with Filebeat -> Logstash -> ES
+
+# Git show g1h2i3j
+commit g1h2i3j
+Author: Sophie Chen <sophie.chen@healthtrack.com>
+Date:   Fri Jul 14 16:30:22 2023 +0200
+
+    Temporarily optimize Logstash filters for latency
+    
+    Production latency at 2.3s. Simplified filter chain.
+    - Removed heavy transformations
+    - Basic email masking restored (local-part visible)
+    - TODO: Restore full anonymization after performance fix (JIRA LOGS-487)
+    
+    Files changed:
+    - /etc/logstash/conf.d/production.conf (simplified filters)
+    - /deployment/ansible/roles/logstash/templates/filters.conf.j2

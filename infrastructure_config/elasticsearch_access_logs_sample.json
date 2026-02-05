@@ -1,0 +1,34 @@
+{
+  "access_audit_sample": [
+    {
+      "timestamp": "2023-11-05T14:22:33Z",
+      "user": "kibana_service_account",
+      "source_ip": "10.0.1.45",
+      "action": "SEARCH",
+      "index": "logs-2023.11.05",
+      "query": "patient.dupont@email.com",
+      "result_count": 142
+    },
+    {
+      "timestamp": "2023-12-18T09:15:47Z",
+      "user": "external_monitoring",
+      "source_ip": "203.45.67.89",
+      "action": "SCROLL",
+      "index": "logs-2023.12.*",
+      "query": "diagnosis_code:E11*",
+      "result_count": 8923,
+      "note": "IP Singapour - service de monitoring qualité DataSearch Pro"
+    },
+    {
+      "timestamp": "2024-01-22T16:30:12Z",
+      "user": "dev_john",
+      "source_ip": "192.168.2.101",
+      "action": "EXPORT_CSV",
+      "index": "logs-2024.01.22",
+      "query": "log_level:ERROR AND service:patient-api",
+      "result_count": 234,
+      "note": "Export pour analyse d'incident - ticket SUPPORT-5582"
+    }
+  ],
+  "note_auditeur": "Ces logs montrent des accès étendus aux données PII. Nécessite investigation sur les justifications business."
+}

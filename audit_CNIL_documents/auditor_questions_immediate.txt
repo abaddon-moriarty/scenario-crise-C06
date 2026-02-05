@@ -1,0 +1,27 @@
+QUESTIONS DE L'AUDITEUR CNIL - À RÉPONDRE DANS L'HEURE
+
+1. DEPUIS QUAND les logs contiennent-ils des données personnelles non anonymisées ?
+   (Précisez la date exacte du début de cette pratique)
+
+2. QUEL EST LE VOLUME TOTAL de données personnelles exposées ?
+   (Nombre d'enregistrements, nombre de personnes concernées)
+
+3. QUI A EU ACCÈS à ces logs en clair ?
+   (Liste des personnes internes et externes)
+
+4. POURQUOI l'anonymisation n'était-elle pas mise en place ?
+   (Décision technique, manque de ressources, ignorance ?)
+
+5. COMMENT garantissez-vous que ces données n'ont pas fuité à l'extérieur ?
+   (Preuves de sécurité, audits d'accès)
+
+6. QUELS SONT VOS ENGAGEMENTS pour garantir que cela ne se reproduira pas ?
+   (Mesures techniques, organisationnelles, formation)
+
+7. AVEZ-VOUS NOTIFIÉ les personnes concernées ?
+   (Conformément à l'article 34 du RGPD)
+
+8. QUEL EST VOTRE PLAN pour anonymiser rétroactivement les données déjà collectées ?
+   (Méthode, délai, validation)
+
+NOTE : Réponses vagues ou incomplètes entraîneront une procédure accélérée.

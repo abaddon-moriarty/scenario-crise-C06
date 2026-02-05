@@ -1,0 +1,11 @@
+timestamp,log_level,service,user_id,user_email,user_full_name,ip_address,action,medical_record_id,diagnosis_code,http_status,request_body
+2023-07-15T14:23:45Z,INFO,patient-api,U-48291,"patient.dupont@email.com","Jean Dupont","89.156.234.12","GET /api/patient/record",MR-88425,"E11.9",200,""
+2023-07-15T14:24:10Z,ERROR,appointment-service,U-32984,"marie.martin@clinique.fr","Dr Marie Martin","203.45.67.89","POST /api/appointment",MR-99234,"",500,"{"patient_id": "U-48291", "reason": "Consultation diabète"}"
+2023-07-15T14:25:33Z,DEBUG,auth-service,U-75623,"admin@healthtrack.com","Admin System","192.168.1.100","User login",,"",200,"{"email": "patient.dupont@email.com", "password_hash": "..."}"
+2023-07-15T14:26:47Z,WARN,prescription-api,U-32984,"marie.martin@clinique.fr","Dr Marie Martin","203.45.67.89","PUT /api/prescription",MR-88425,"E11.9",400,"{"medication": "Metformin", "dosage": "500mg"}"
+2023-07-15T14:27:12Z,INFO,lab-results,U-11238,"lab.technician@lab.fr","Technicien Lab","78.124.56.90","POST /api/lab",MR-66712,"Z00.8",201,"{"result": "HbA1c: 7.2%", "patient_email": "patient.dupont@email.com"}"
+2023-08-22T09:15:30Z,ERROR,billing-service,U-88425,"billing@healthtrack.com","Service Facturation","10.0.2.15","GET /api/invoice",MR-99234,"",403,""
+2023-09-05T16:45:22Z,DEBUG,notification-service,U-48291,"patient.dupont@email.com","Jean Dupont","89.156.234.12","SMS sent",MR-88425,"E11.9",200,"{"phone": "+33612345678", "message": "Rappel consultation"}"
+2023-10-12T11:30:15Z,INFO,health-metrics,U-75623,"admin@healthtrack.com","Admin System","192.168.1.100","Data export",,"",200,"{"patients": ["U-48291", "U-66712"], "period": "2023-Q3"}"
+2023-11-08T13:22:44Z,ERROR,api-gateway,,,"","203.45.67.89","Request blocked",,"",429,""
+2023-12-19T08:10:05Z,DEBUG,patient-api,U-48291,"patient.dupont@email.com","Jean Dupont","89.156.234.12","Profile update",MR-88425,"E11.9",200,"{"address": "12 Rue de Paris, 75001", "phone": "+33612345678"}"

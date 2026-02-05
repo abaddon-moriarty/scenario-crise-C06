@@ -1,0 +1,50 @@
+SCÉNARIOS D'EXPOSITION MÉDIATIQUE
+
+SCÉNARIO A : FUITE CONTROLLÉE (optimiste)
+- Source : Communication officielle HealthTrack
+- Ton : Transparent, responsable
+- Message : "Nous avons identifié une faille, nous corrigeons, nous notifions"
+- Couverture médiatique : Articles techniques, limités aux pages business
+- Durée : 1-2 jours dans l'actualité
+- Impact réputation : Modéré (géré professionnellement)
+
+SCÉNARIO B : FUITE PAR UN PATIENT (réaliste)
+- Source : Patient découvrant ses données exposées
+- Ton : Victime, indigné
+- Message : "HealthTrack a exposé mes données santé les plus sensibles"
+- Couverture : Presse grand public, TV, réseaux sociaux
+- Hashtags : #HealthTrackGate #DonneesSante #RGPD
+- Durée : 1-2 semaines de couverture intensive
+- Impact : Perte de confiance significative
+
+SCÉNARIO C : INVESTIGATION JOURNALISTIQUE (pessimiste)
+- Source : Journaliste d'investigation
+- Ton : Scandale, négligence
+- Message : "HealthTrack savait depuis des mois et n'a rien fait"
+- Couverture : Reportages longs, interviews patients, enquête CNIL
+- Exclusivité : Collaboration avec média national
+- Durée : Mois de couverture, suivis réguliers
+- Impact : Destruction de la marque, démissions exigées
+
+SCÉNARIO D : ACTION COLLECTIVE AMPLIFIÉE (catastrophique)
+- Source : Association de patients + cabinet d'avocats
+- Ton : Combat juridique, mobilisation
+- Message : "45,000 patients lésés, action collective lancée"
+- Couverture : Continue pendant toute la procédure judiciaire
+- Ralliement : Politiciens, célébrités, influenceurs
+- Durée : Années
+- Impact : Faillite possible
+
+MESSAGES CLÉS À PRÉPARER :
+1. Pour les patients : Transparence + mesures de protection
+2. Pour les professionnels de santé : Continuité de service garantie
+3. Pour les médias : Responsabilité assumée + plan d'action
+4. Pour les employés : Stabilité de l'entreprise + éthique renforcée
+
+CONTACTS MÉDIAS À ANTICIPER :
+- Le Monde / Tech section
+- BFM Business
+- France Info
+- Mediapart (investigation)
+- Presse médicale (Le Quotidien du Médecin)
+- Réseaux sociaux (influenceurs santé)

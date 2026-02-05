@@ -1,0 +1,66 @@
+{
+  "summary": {
+    "total_patients_affected": 45000,
+    "total_healthcare_professionals": 1200,
+    "total_employees": 85,
+    "countries_affected": ["France", "Belgique", "Suisse"]
+  },
+  "patient_categories": [
+    {
+      "category": "Chronic disease patients",
+      "count": 28000,
+      "sensitivity_level": "Very High",
+      "data_exposed": ["Full medical history", "Treatment plans", "Contact info"]
+    },
+    {
+      "category": "Mental health patients",
+      "count": 8500,
+      "sensitivity_level": "Extreme",
+      "data_exposed": ["Therapy notes", "Medication history", "Diagnosis codes"]
+    },
+    {
+      "category": "Rare disease patients",
+      "count": 3200,
+      "sensitivity_level": "Extreme",
+      "data_exposed": ["Genetic data references", "Research participation", "Specialist contacts"]
+    },
+    {
+      "category": "General health monitoring",
+      "count": 5300,
+      "sensitivity_level": "High",
+      "data_exposed": ["Vital signs history", "Lifestyle data", "Family medical history"]
+    }
+  ],
+  "notable_cases": [
+    {
+      "patient_id": "P-98234",
+      "category": "Public figure",
+      "risk": "Media exposure",
+      "data_exposed": "Full psychiatric treatment history"
+    },
+    {
+      "patient_id": "P-45671",
+      "category": "Minor (16 years)",
+      "risk": "Legal guardian notification required",
+      "data_exposed": "Gender identity therapy records"
+    },
+    {
+      "patient_id": "P-11289",
+      "category": "Clinical trial participant",
+      "risk": "Trial integrity compromised",
+      "data_exposed": "Experimental treatment responses"
+    }
+  ],
+  "legal_requirements_notification": {
+    "patients_to_notify": "All 45000",
+    "method": "Registered letter",
+    "deadline": "72 hours from discovery",
+    "estimated_cost": "€4.50 per letter × 45000 = €202,500",
+    "content_requirements": [
+      "Nature of personal data concerned",
+      "Likely consequences of the breach",
+      "Measures taken or proposed",
+      "Contact point for more information"
+    ]
+  }
+}

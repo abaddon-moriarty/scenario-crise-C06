@@ -1,0 +1,10 @@
+processing_id,purpose,data_categories,retention_period,legal_basis,security_measures,data_recipients
+PRC-001,Medical monitoring,health_data,diagnosis,20 years,Article 9(2)(h) - Healthcare,Encryption at rest,Healthcare professionals
+PRC-002,Appointment management,contact_info,calendar,5 years,Consent,Access control,Medical staff
+PRC-003,Billing & invoicing,financial_data,10 years,Legal obligation,PCI-DSS compliance,Accounting department
+PRC-004,System debugging,logs_containing_pii,7 days,Legitimate interest,"Anonymization, Access logs","Application logs for technical troubleshooting"
+PRC-005,Research & analytics,anonymized_health_data,10 years,Public interest,Aggregation, anonymization,Research partners
+PRC-006,Customer support,contact_info,communication_history,3 years,Consent,Encryption in transit,Support team
+PRC-007,Security audit,audit_logs_with_pii,10 years,Legal obligation (L. 232-1 CSI),Chiffrement AES-256,"Legal requirement - cannot be anonymized"
+PRC-008,Compliance monitoring,user_access_logs,5 years,Legal obligation (L. 1110-4 CSP),Chiffrement + RBAC,"Access to health data must be traceable"
+PRC-009,Fraud detection,transaction_logs,3 years,Legitimate interest,Anonymization after 30 days,"Mixed PII and technical data"

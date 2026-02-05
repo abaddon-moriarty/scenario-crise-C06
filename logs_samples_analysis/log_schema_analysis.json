@@ -1,0 +1,46 @@
+{
+  "log_fields_analysis": {
+    "fields_with_pii": [
+      {
+        "field": "user_email",
+        "pii_category": "Identifiant direct",
+        "gdpr_article": "Article 4(1)",
+        "risk_level": "Élevé",
+        "sensitive_data": "Oui - peut révéler des conditions médicales via contexte"
+      },
+      {
+        "field": "user_full_name",
+        "pii_category": "Identifiant direct", 
+        "gdpr_article": "Article 4(1)",
+        "risk_level": "Élevé",
+        "sensitive_data": "Oui - combiné avec d'autres champs"
+      },
+      {
+        "field": "ip_address",
+        "pii_category": "Identifiant indirect",
+        "gdpr_article": "Article 4(1)",
+        "risk_level": "Moyen",
+        "sensitive_data": "Oui - géolocalisation approximative"
+      },
+      {
+        "field": "medical_record_id",
+        "pii_category": "Identifiant santé",
+        "gdpr_article": "Article 9 - Données sensibles",
+        "risk_level": "Très élevé",
+        "sensitive_data": "Oui - données santé par association"
+      },
+      {
+        "field": "diagnosis_code",
+        "pii_category": "Donnée santé directe",
+        "gdpr_article": "Article 9 - Données sensibles",
+        "risk_level": "Très élevé",
+        "sensitive_data": "Oui - diagnostic médical"
+      }
+    ],
+    "fields_without_pii": ["timestamp", "log_level", "service", "http_status"],
+    "contextual_pii": [
+      "request_body peut contenir des PII selon le contenu",
+      "L'association de plusieurs champs non-PII peut devenir PII"
+    ]
+  }
+}

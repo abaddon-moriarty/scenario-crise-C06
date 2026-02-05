@@ -1,0 +1,29 @@
+{
+  "policies": {
+    "logs-retention-policy": {
+      "status": "STOPPED",
+      "last_modified": "2023-10-25T14:30:00Z",
+      "phases": {
+        "hot": {
+          "min_age": "0ms",
+          "actions": {}
+        },
+        "delete": {
+          "min_age": "90d",
+          "actions": {
+            "delete": {}
+          }
+        }
+      },
+      "error": "Policy execution halted after ES upgrade 7.17.0 → 7.17.3"
+    }
+  },
+  "indices_affected": [
+    "logs-2023.10.*",
+    "logs-2023.11.*", 
+    "logs-2023.12.*",
+    "logs-2024.01.*",
+    "logs-2024.02.*",
+    "logs-2024.03.*"
+  ]
+}

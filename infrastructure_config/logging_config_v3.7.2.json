@@ -1,0 +1,28 @@
+{
+  "version": "3.7.2",
+  "release_date": "2023-12-05",
+  "logging_configuration": {
+    "network_logging": {
+      "enabled": true,
+      "level": "DEBUG",
+      "capture_headers": true,
+      "capture_body": true,
+      "redact_fields": ["password", "token"],
+      "note": "Temporary for crash debugging - disable after Q1 2024"
+    },
+    "analytics_logging": {
+      "enabled": true,
+      "include_user_id": true,
+      "include_device_info": true
+    },
+    "privacy": {
+      "gdpr_compliant": false,
+      "reason": "Debug mode overrides privacy settings"
+    }
+  },
+  "impact_metrics": {
+    "log_volume_increase": "4x",
+    "pii_in_logs": "High",
+    "data_sent_to_backend": "2.3MB/user/month"
+  }
+}

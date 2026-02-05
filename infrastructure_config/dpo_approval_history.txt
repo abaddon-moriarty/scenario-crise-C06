@@ -1,0 +1,30 @@
+HISTORIQUE DES VALIDATIONS DPO
+
+10 MAI 2023 - VALIDATION POLITIQUE LOGS
+DPO: "La politique de conservation et d'anonymisation est conforme au RGPD. 
+Recommandation : Mettre en place des contrôles trimestriels."
+
+15 JUIN 2023 - CONTRAT CLOUDLOGS INC
+DPO: "Le contrat inclut les clauses nécessaires. Vérifier l'implémentation technique."
+
+14 JUILLET 2023 - DÉPLOIEMENT LOGSTASH v2.3
+DevOps: "Nous désactivons temporairement l'anonymisation pour problèmes de performance."
+DPO: "À condition que ce soit temporaire (max 7 jours). Documenter la décision."
+
+NOTE: La décision du 14 juillet n'a jamais été documentée officiellement.
+
+1 AOÛT 2023 - RAPPORT TRIMESTRIEL
+DPO: "Je n'ai pas reçu le rapport de vérification de l'anonymisation. Relance envoyée."
+
+1 NOVEMBRE 2023 - RAPPORT TRIMESTRIEL  
+DPO: "Toujours pas de rapport. Escalade à la direction."
+
+15 DÉCEMBRE 2023 - EMAIL DU DPO AU CTO
+"Cher [CTO], je suis préoccupé par l'absence de suivi sur l'anonymisation des logs. 
+Risque de non-conformité RGPD. Urgence : réunion la semaine prochaine."
+
+NOTE: La réunion n'a jamais eu lieu.
+
+5 MARS 2024 - DERNIER EMAIL DPO
+"Je démissionne de mon poste de DPO effectif à compter du 31 mars. 
+Je n'ai pas les moyens d'exercer mes missions correctement."

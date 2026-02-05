@@ -1,0 +1,15 @@
+{
+  "parsing_analysis_2023_q3": {
+    "total_logs_analyzed": 4250000,
+    "successfully_parsed": 3740000,
+    "parse_errors": 510000,
+    "parse_error_rate": "12%",
+    "error_causes": {
+      "json_syntax": "45%",
+      "timestamp_format": "30%",
+      "field_missing": "15%",
+      "unknown": "10%"
+    },
+    "note": "Les logs non parsés bypassent le fingerprint plugin. Vérifier si contiennent PII."
+  }
+}

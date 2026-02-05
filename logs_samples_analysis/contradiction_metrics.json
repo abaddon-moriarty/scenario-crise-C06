@@ -1,0 +1,22 @@
+{
+  "analysis_discrepancies": {
+    "estimated_patients_affected": {
+      "method_1_based_on_emails": 38500,
+      "method_2_based_on_names": 45200,
+      "method_3_based_on_records": 29800,
+      "note": "Les méthodes donnent des résultats divergents. Investigation nécessaire."
+    },
+    "start_date_analysis": {
+      "first_log_with_email": "2023-07-15",
+      "first_log_with_diagnosis": "2023-07-12",
+      "first_log_with_full_name": "2023-08-03",
+      "conclusion": "La contamination semble progressive, pas un événement unique."
+    },
+    "system_responsibility": {
+      "patient_api": "Oui - 100% des logs contiennent PII",
+      "appointment_service": "Mixte - 60% avec PII, 40% sans",
+      "billing_service": "Non - 0% PII détecté",
+      "auth_service": "Variable - emails parfois hashés, parfois en clair"
+    }
+  }
+}

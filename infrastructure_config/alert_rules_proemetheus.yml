@@ -1,0 +1,27 @@
+groups:
+- name: logstash_alerts
+  rules:
+  - alert: LogstashPipelineStalled
+    expr: logstash_pipeline_events_outstanding > 1000
+    for: 5m
+    labels:
+      severity: critical
+    annotations:
+      summary: "Logstash pipeline backlog trop important"
+      
+  - alert: ElasticSearchClusterYellow
+    expr: elasticsearch_cluster_health_status{status="yellow"} == 1
+    for: 10m
+    labels:
+      severity: warning
+      
+  - alert: HighMemoryUsage
+    expr: container_memory_usage_bytes{container="logstash"} > 2 * 1024^3
+    for: 3m
+    labels:
+      severity: warning
+
+# Note ajoutée 2023-09-01 :
+# Les alertes d'anonymisation ont été désactivées car
+# le plugin fingerprint est inactif. À réactiver quand
+# l'anonymisation sera remise en service.

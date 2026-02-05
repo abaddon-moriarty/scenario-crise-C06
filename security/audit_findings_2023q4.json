@@ -1,0 +1,32 @@
+{
+  "audit_date": "2023-12-15",
+  "findings": [
+    {
+      "id": "FIND-12",
+      "title": "Static Anonymization Key",
+      "severity": "Medium",
+      "description": "SHA256 key 'healthtrack_prod_2023' used across environments",
+      "impact": "Hash reversible if key compromised - pseudonymization not anonymization",
+      "status": "In Progress",
+      "owner": "devops_team"
+    },
+    {
+      "id": "FIND-23",
+      "title": "Mobile SDK Excessive Logging",
+      "severity": "High",
+      "description": "Mobile app sends full request/response bodies including PII",
+      "impact": "GDPR violation - health data in debug logs",
+      "status": "Acknowledged",
+      "owner": "mobile_team"
+    },
+    {
+      "id": "FIND-31",
+      "title": "ILM Policy Failure",
+      "severity": "Medium",
+      "description": "Index lifecycle management not deleting old logs after ES upgrade",
+      "impact": "Retention exceeds 90 days policy",
+      "status": "Backlogged",
+      "owner": "infra_team"
+    }
+  ]
+}

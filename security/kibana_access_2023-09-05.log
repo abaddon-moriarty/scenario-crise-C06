@@ -1,0 +1,5 @@
+2023-09-05T14:02:15Z 185.162.12.34 GET /app/kibana 200 "Mozilla/5.0 (compatible; Shodan)"
+2023-09-05T14:03:22Z 203.45.67.89 GET /api/saved_objects/_find 200 "DataSearchPro-Monitor/2.1"
+2023-09-05T14:05:47Z 192.168.2.101 GET /api/saved_objects/dashboard 200 "Mozilla/5.0"
+2023-09-05T14:12:33Z 89.156.234.12 GET /app/kibana 403 "Mozilla/5.0"
+2023-09-05T15:45:18Z 10.0.1.45 POST /api/reporting/generate 200 "kibana_service_account"

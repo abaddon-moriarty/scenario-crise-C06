@@ -1,0 +1,6 @@
+ticket_id,date,service,user,description,status,priority
+SUPPORT-5582,2024-01-22,patient-api,dev_john,"Export logs for performance analysis",Closed,Medium
+CLOUD-1182,2023-08-15,infra,support@cloudlogs.com,"Request raw logs for latency investigation",Closed,High
+MOBILE-2297,2023-12-10,mobile-app,qa_team,"App crashes when loading patient data",Open,High
+DATA-3315,2024-02-01,analytics,data_team,"Need access to raw logs for model training",Pending,Low
+SEC-4456,2023-11-05,security,sec_team,"Suspicious queries in Kibana",Closed,High

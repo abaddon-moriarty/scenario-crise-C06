@@ -1,0 +1,67 @@
+{
+  "pipeline_version": "v2.3",
+  "last_updated": "2023-07-14",
+  "stages": [
+    {
+      "name": "log-collection",
+      "component": "Filebeat",
+      "config": {
+        "paths": ["/var/log/*.log"],
+        "fields": {"environment": "production", "application": "healthtrack"},
+        "multiline_pattern": "^\\[\\d{4}-\\d{2}-\\d{2}"
+      }
+    },
+    {
+      "name": "log-parsing",
+      "component": "Logstash",
+      "config": {
+        "filters": [
+          {
+            "name": "json_parser",
+            "enabled": true,
+            "config": {"source": "message", "target": "[parsed]"}
+          },
+          {
+            "name": "date_matcher",
+            "enabled": true,
+            "config": {"match": ["timestamp", "ISO8601"]}
+          },
+          {
+            "name": "fingerprint_anonymizer",
+            "enabled": false,
+            "config": {
+              "method": "SHA256",
+              "key": "${ANONYMIZATION_KEY}",
+              "fields": ["user_email", "user_full_name", "ip_address"]
+            },
+            "comment": "DISABLED DUE TO PERFORMANCE - 2023-07-14"
+          }
+        ]
+      }
+    },
+    {
+      "name": "log-storage",
+      "component": "ElasticSearch",
+      "config": {
+        "hosts": ["es1.internal:9200", "es2.internal:9200"],
+        "index": "logs-%{+YYYY.MM.dd}",
+        "document_type": "_doc"
+      }
+    },
+    {
+      "name": "log-archive",
+      "component": "S3",
+      "config": {
+        "bucket": "healthtrack-logs-prod",
+        "region": "eu-west-1",
+        "prefix": "raw-logs/",
+        "compression": "gzip"
+      }
+    }
+  ],
+  "environment_variables": {
+    "ANONYMIZATION_KEY": "NOT_SET_IN_PRODUCTION",
+    "LOG_LEVEL": "DEBUG",
+    "RETENTION_DAYS": "90"
+  }
+}

@@ -1,0 +1,68 @@
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: filebeat
+  namespace: logging
+spec:
+  template:
+    spec:
+      containers:
+      - name: filebeat
+        image: docker.elastic.co/beats/filebeat:7.17.0
+        env:
+        - name: LOG_LEVEL
+          value: "info"
+        - name: ANONYMIZATION_ENABLED
+          value: "false"  # Temporarily disabled for perf - TODO: re-enable
+        - name: LOGSTASH_HOST
+          value: "logstash.logging.svc.cluster.local"
+        resources:
+          limits:
+            memory: 512Mi
+          requests:
+            memory: 256Mi
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: logstash-config
+  namespace: logging
+data:
+  logstash.conf: |
+    input {
+      beats {
+        port => 5044
+      }
+    }
+    
+    filter {
+      # Performance optimization added 2023-07-14
+      # fingerprint {
+      #   source => ["user_email", "user_full_name"]
+      #   method => "SHA256"
+      #   key => "${ANONYMIZATION_KEY}"
+      # }
+      
+      # Added for GDPR compliance - 2023-06-10
+      # mutate {
+      #   replace => { "user_email" => "[REDACTED]" }
+      #   replace => { "user_full_name" => "[REDACTED]" }
+      # }
+      
+      # New fields for health monitoring
+      grok {
+        match => { "message" => "%{TIMESTAMP_ISO8601:timestamp}" }
+      }
+    }
+    
+    output {
+      elasticsearch {
+        hosts => ["elasticsearch:9200"]
+        index => "logs-%{+YYYY.MM.dd}"
+      }
+      
+      s3 {
+        bucket => "healthtrack-logs-prod"
+        region => "eu-west-1"
+      }
+    }

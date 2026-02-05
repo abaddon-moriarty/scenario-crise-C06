@@ -1,0 +1,4 @@
+2023-09-05T15:30:22Z ERROR: Failed to parse JSON: {"timestamp": 1693927822, "user": "patient.dupont@email.com", "action": "login"}
+2023-09-05T15:31:45Z ERROR: Invalid timestamp format: 1693927905.123
+2023-09-05T15:33:10Z ERROR: Missing required field 'service' in log entry
+2023-10-12T11:22:33Z ERROR: Failed to parse JSON: {"user_email": "marie.martin@clinique.fr", "diagnosis": "E11.9", "timestamp": "2023-10-12T11:22:33Z"}
